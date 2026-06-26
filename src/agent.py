@@ -11,7 +11,7 @@ load_dotenv()
 groq_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 hindsight = Hindsight(
-    base_url="https://api.hindsight.vectorize.io/v1",
+    base_url="https://api.hindsight.vectorize.io",
     api_key=os.getenv("HINDSIGHT_API_KEY")
 )
 BANK_ID = os.getenv("HINDSIGHT_PIPELINE_ID")
